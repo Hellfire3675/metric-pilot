@@ -1,4 +1,4 @@
-import { agent, classify, fallback } from './agent.mjs';
+import { agent, classify, fallback } from './agent.mjs?v=2';
 import { embed } from './embed.mjs';
 
 let router;

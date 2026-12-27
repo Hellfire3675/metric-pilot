@@ -12,10 +12,9 @@ const fail = (why, next='profile') => ({ why, next });
 
 function fit(x,y) {
   const mx = mean(x), my = mean(y);
-  const variance = a => sum(a.map(v => (v-meanCached.get(a))**2));
-  const meanCached = new Map([[x,mx],[y,my]]);
+  const variance = (a,center) => sum(a.map(v => (v-center)**2));
   const cross = sum(x.map((v,i) => (v-mx)*(y[i]-my)));
-  const xx = variance(x), yy = variance(y);
+  const xx = variance(x,mx), yy = variance(y,my);
   const slope = xx ? cross/xx : 0;
   return { predict:t => my + slope*(t-mx), r:xx && yy ? cross/Math.sqrt(xx*yy) : null };
 }
@@ -97,10 +96,9 @@ export function execute(intent, table, info, targets) {
   if (intent !== 'forecast') return fail('Unsupported tool.');
   if (n < 8 || gaps) return fail('Forecast requires at least eight consecutive monthly totals.', 'trend');
   const series = points.map(p=>p.value);
-  const xs = series.map((_,i)=>i);
   // Rolling one-step evaluation on the final three months, never fitting future rows.
   const candidates = {
-    'Linear trend': a => fit(xs.slice(0,a.length),a).predict(a.length),
+    'Linear trend': a => fit(a.map((_,i)=>i),a).predict(a.length),
     'Last value': a => a.at(-1),
     'Three-month mean': a => mean(a.slice(-3))
   };

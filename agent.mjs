@@ -1,5 +1,5 @@
 import { parseCSV, profile } from './table.mjs';
-import { execute, fmt } from './tools.mjs';
+import { execute, fmt } from './tools.mjs?v=2';
 
 export const actions = {rank:'Group totals',profile:'Quality audit',trend:'Monthly trend',
   forecast:'Forecast',anomaly:'Outlier scan',correlation:'Correlation'};

@@ -1,5 +1,5 @@
 import { profile, parseCSV } from './table.mjs';
-import { agent, report, actions } from './agent.mjs';
+import { agent, report, actions } from './agent.mjs?v=2';
 import { plot } from './chart.mjs';
 import { fmt } from './tools.mjs';
 
@@ -66,7 +66,7 @@ function lock(flag) {
   busy=flag;
   for(const item of document.querySelectorAll('#form input,#form select,#form button:not(#cancel),#open'))
     item.disabled=flag;
-  $('go').hidden=!flag;
+  $('go').hidden=flag;
   $('cancel').hidden=!flag;
 }
 function stop(reason) {
@@ -86,7 +86,7 @@ $('form').onsubmit=e=>{
   status('Preparing analysis…');
   $('badge').textContent='Running';
   try {
-    worker??=new Worker('./agent.worker.mjs',{type:'module'});
+    worker??=new Worker('./agent.worker.mjs?v=2',{type:'module'});
     worker.onerror=()=>stop('The worker stopped. Please refresh and try again.');
     worker.onmessage=({data})=>{
       if(data.progress) status(data.progress);
