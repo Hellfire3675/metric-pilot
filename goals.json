@@ -1,0 +1,74 @@
+{
+  "rank": [
+    "Which region has the highest revenue?",
+    "Rank products by total orders",
+    "Compare sales by department",
+    "Show me the best performing category",
+    "Break down costs by supplier",
+    "Which team gets the most tickets?",
+    "List the top groups by volume",
+    "Who generates the largest total?",
+    "How do channels compare by sales?",
+    "Summarize profits for each region"
+  ],
+  "trend": [
+    "How have revenues changed over time?",
+    "Show monthly sales trends",
+    "Plot visitors by date",
+    "Track orders across the year",
+    "Has the volume increased since January?",
+    "Chart expenses over time",
+    "How did demand evolve?",
+    "Display the time series for costs",
+    "Compare monthly order totals",
+    "Graph the change in customer count"
+  ],
+  "forecast": [
+    "Predict the next three months of orders",
+    "Forecast future revenue",
+    "Project demand into next quarter",
+    "Estimate upcoming sales",
+    "How many visits should we expect next month?",
+    "Make a projection for future periods",
+    "Extrapolate the trend",
+    "Predict future totals",
+    "What might volume be in the next few months?",
+    "Forecast upcoming demand"
+  ],
+  "anomaly": [
+    "Find unusual spikes in revenue",
+    "Look for outliers in orders",
+    "Which rows are abnormal?",
+    "Flag unexpected drops",
+    "Are there any extreme values?",
+    "Detect anomalies in demand",
+    "Spot unusually high or low costs",
+    "Find suspicious amounts in the data",
+    "Identify exceptions in transaction size",
+    "Which records stand out?"
+  ],
+  "correlation": [
+    "How are revenue and spend related?",
+    "Measure the correlation between orders and sales",
+    "Do costs rise when traffic rises?",
+    "Compare the relationship between two variables",
+    "Which measures move together?",
+    "Does marketing spend track visits?",
+    "Are these two metrics associated?",
+    "Look for a linear relationship",
+    "Show a scatter plot for cost versus revenue",
+    "Is there a connection between conversions and clicks?"
+  ],
+  "profile": [
+    "Summarize this dataset",
+    "Check data quality",
+    "Find missing cells and duplicate records",
+    "Tell me about my table",
+    "Give an overview of the columns",
+    "Audit my spreadsheet",
+    "Count blank values",
+    "Inspect the file structure",
+    "What fields are available?",
+    "Describe the dataset and its problems"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "rank": [
+    "Who leads the market across territories?",
+    "Split revenue across channels and sort them",
+    "Which store sold the most items?"
+  ],
+  "trend": [
+    "Show the evolution of monthly registrations",
+    "Visualize revenue over the last twelve months",
+    "Is traffic growing over time?"
+  ],
+  "forecast": [
+    "What is the outlook for next month?",
+    "Estimate sales beyond the end of the data",
+    "Project revenue forward three periods"
+  ],
+  "anomaly": [
+    "Flag odd sales observations",
+    "Identify exceptionally large refunds",
+    "Any outlier payments?"
+  ],
+  "correlation": [
+    "Are costs linked to conversions?",
+    "Calculate Pearson correlation for clicks and orders",
+    "Plot two numeric measures against one another"
+  ],
+  "profile": [
+    "How clean is this CSV?",
+    "Provide a high level overview of the file",
+    "Which columns contain gaps?"
+  ]
+}
