@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metric Pilot · CSV analysis agent</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script></head>
+<body>
+<header><div class="wrap row"><a class="brand" href="./"><img src="mark.svg" alt="">Metric Pilot</a>
+<nav><button id="guide">How it works</button><a href="https://github.com/Hellfire3675/metric-pilot">GitHub ↗</a></nav></div></header>
+<main class="wrap">
+<div class="row intro"><div><h1>Analysis workspace</h1><p>Give the agent a goal and inspect the analysis it runs.</p></div>
+<button id="open">↑ &nbsp;Import CSV</button></div>
+<section class="command">
+<div class="row"><button id="dataset"></button><span id="meta"></span></div>
+<form id="form"><div class="entry"><input id="goal" aria-label="Analysis goal" required maxlength="350" value="Forecast revenue for the next three months" placeholder="Ask about your data…">
+<button class="primary" id="go">Run agent &nbsp; →</button><button id="cancel" type="button" hidden>Stop</button></div>
+<div class="row choices"><div id="presets"></div><button id="configure" type="button">Tool &amp; columns ⚙</button></div>
+<div id="overrides" hidden></div>
+</form>
+</section>
+<div id="state" role="status"></div>
+<div class="grid">
+<section class="analysis">
+<div class="row"><h2 id="title">Results</h2><button id="save" disabled>↓ Report</button></div>
+<p id="finding"></p>
+<div id="chart"></div><div id="caption"></div>
+<p id="caveat"></p>
+<div class="row"><button id="values" disabled>View results table ↗</button><span id="used"></span></div>
+</section>
+<section class="log"><div class="row"><h2>Run log</h2><span id="badge"></span></div><ol id="events"></ol></section>
+</div>
+<footer>Runs in this tab. Automatic tool selection loads about 36 MB on first use. Manual tools run without a model download.</footer>
+</main>
+<dialog id="modal">
+<div class="row"><h2 id="dialog-title"></h2><button id="close" aria-label="Close">×</button></div>
+<div id="body"></div>
+<form id="load" hidden>
+<p>Choose one comma-separated file or paste CSV. Include a header and use YYYY-MM or YYYY-MM-DD for dates.</p>
+<input type="file" accept=".csv,text/csv" aria-label="Choose CSV" id="file">
+<textarea id="paste" aria-label="Paste CSV" maxlength="2000000" rows="6" placeholder="Month,Channel,Revenue"></textarea>
+<p>Limit of 2 MB, 10,000 data rows and 50 columns. Files stay in memory until you replace them or reload.</p>
+<div id="error" role="alert"></div>
+<div class="row"><button type="button" id="restore">Use sample data</button><button class="primary">Load data</button></div>
+</form></dialog></body></html>
